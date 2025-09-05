@@ -1,0 +1,162 @@
+/* ================================
+   🌙 Dark Theme Profile Container
+================================= */
+.profile-container {
+
+  width: 100%;
+  max-width: 1200px;  /* keeps content centered */
+  margin: 0 auto;      /* center horizontally */
+  padding: 2rem;
+  background: linear-gradient(145deg, #1a1f29, #151922);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;   /* full height */
+  transition: all 0.3s ease;
+  border: 1px solid rgba(74,144,226,0.15);
+  margin-top: 20px;
+  box-sizing: border-box; /* prevents overflow */
+}
+
+
+/* Smooth hover glow for container */
+.profile-container:hover {
+  box-shadow: 0 12px 35px rgba(74,144,226,0.3);
+}
+
+/* User info top-left */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+.profile-avatar {
+  color: #ffffff;                 /* white icon on dark background */
+  background: linear-gradient(135deg, #4a90e2, #357abd);  /* subtle gradient */
+  border-radius: 50%;             /* circular avatar */
+  padding: 12px;                  /* spacing inside circle */
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.6);  /* glowing effect */
+  font-size: 50px;                /* increase icon size */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-avatar:hover {
+  transform: scale(1.1);          /* subtle grow on hover */
+  box-shadow: 0 8px 25px rgba(74, 144, 226, 0.8);  /* glow intensifies */
+}
+
+.profile-username {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e2e8f0; /* softer white */
+}
+
+/* Loader center */
+.profile-loader {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+/* Main content (split layout for medium+ screens) */
+.profile-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+@media (min-width: 768px) {
+  .profile-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .profile-section {
+    flex: 1;
+  }
+}
+
+/* Section */
+.profile-section {
+  background: rgba(255,255,255,0.05);
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(74,144,226,0.25);
+  color: #e2e8f0;
+}
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #f5f7fa;
+}
+.empty-msg {
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+/* Item cards */
+.item-card {
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(74,144,226,0.15);
+  border-radius: 0.5rem;
+  background: rgba(255,255,255,0.03);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.item-card:hover {
+  background: rgba(74,144,226,0.08);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74,144,226,0.3);
+}
+.item-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #cbd5e1;
+}
+.item-body {
+  margin-bottom: 0.5rem;
+  color: #e2e8f0;
+}
+.item-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+.icon {
+  vertical-align: middle;
+  color: #4a90e2;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.icon:hover {
+  color: #6ab0ff;
+  transform: scale(1.15);
+}
+
+/* ================================
+   🔹 Responsive Styles
+================================= */
+@media (max-width: 768px) {
+  .profile-section {
+    padding: 0.8rem;
+  }
+  .section-title {
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-content {
+    flex-direction: column;
+  }
+  .section-title {
+    font-size: 1rem;
+  }
+}

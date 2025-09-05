@@ -1,0 +1,156 @@
+/* ====== Answer Card (Dark Vibe) ====== */
+.answer_card {
+  background: #1c1f2e; /* dark indigo/gray */
+  border-radius: 12px;
+  padding: 12px;
+  margin: 12px auto;
+  width: 92%;
+  max-width: 650px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.55);
+  font-family: 'Ubuntu', Arial, Helvetica, sans-serif;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid rgba(90, 110, 255, 0.2); /* glowing edge */
+}
+
+.answer_card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(90, 110, 255, 0.25);
+}
+
+/* ====== Header ====== */
+.answer_header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: #dbe1ff;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  font-family: 'Ubuntu', Arial, Helvetica, sans-serif;
+  border-bottom: 1px solid rgba(90, 110, 255, 0.25);
+  padding-bottom: 4px;
+}
+
+/* ====== Body ====== */
+.answer_body {
+  font-size: 0.95rem;
+  color: #e3e6ff;
+  background: #252a3d;
+  padding: 10px;
+  border-radius: 8px;
+  line-height: 1.55;
+  margin-bottom: 8px;
+  white-space: pre-wrap;
+  border-left: 3px solid #5a6eff;
+  font-family: 'Roboto Mono', 'Courier New', monospace;
+  font-weight: 500;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.answer_body.expanded {
+  -webkit-line-clamp: unset;
+  overflow: visible;
+  background: #2d3249;
+  border-left: 3px solid #7a89ff;
+}
+
+/* "see more / see less" */
+.answer_body::after {
+  content: "... see more";
+  position: absolute;
+  bottom: 4px;
+  right: 10px;
+  background: linear-gradient(to right, transparent, #252a3d 70%);
+  color: #8da2ff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding-left: 4px;
+  cursor: pointer;
+  display: block;
+  font-family: 'Ubuntu', Arial, Helvetica, sans-serif;
+}
+
+.answer_body.expanded::after {
+  content: "see less";
+  background: none;
+  color: #ff6b81; /* subtle red for contrast */
+}
+
+/* ====== Footer ====== */
+.answer_footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(90, 110, 255, 0.25);
+  padding-top: 6px;
+}
+
+.answer_like {
+  background: rgba(90, 110, 255, 0.1);
+  border: none;
+  padding: 4px 10px;
+  border-radius: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+  color: #8da2ff;
+  transition: background 0.15s, transform 0.1s;
+  font-family: 'Ubuntu', Arial, Helvetica, sans-serif;
+  font-size: 0.85rem;
+}
+
+.answer_like:hover {
+  background: rgba(90, 110, 255, 0.2);
+  transform: scale(1.06);
+}
+
+.answer_like svg {
+  color: #8da2ff;
+  font-size: 16px;
+}
+
+.answer_date {
+  color: #9ca3c9;
+  font-size: 0.82rem;
+  font-style: italic;
+  font-family: 'Ubuntu', Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .answer_card {
+    padding: 10px;
+  }
+  .answer_body {
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+  .answer_like {
+    padding: 4px 8px;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .answer_card {
+    width: 98%;
+    padding: 8px;
+  }
+  .answer_header {
+    font-size: 0.95rem;
+  }
+  .answer_body {
+    font-size: 0.9rem;
+  }
+}

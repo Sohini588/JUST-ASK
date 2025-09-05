@@ -1,0 +1,188 @@
+/* ================================
+   🌙 Dark Theme Container (Full Height, Responsive)
+================================= */
+.addQuestion-container {
+  width: 100%;
+  max-width: 800px; /* max width */
+  min-height: 90vh; /* full viewport height */
+  margin: 0 auto;
+  margin-top: 10px;
+  padding: 25px;
+  background: linear-gradient(145deg, #1a1f29, #151922);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  color: #e2e8f0;
+  font-family: 'Segoe UI', sans-serif;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* or center for vertical centering */
+
+  box-sizing: border-box; /* ✅ include padding in width */
+}
+
+/* Prevent body horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+/* Title */
+.addQuestion-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Form Box */
+.addQuestion-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex: 1; /* take remaining space */
+}
+
+/* Labels */
+.addQuestion-label {
+  font-weight: 500;
+  color: #a0aec0;
+}
+
+/* Textarea */
+.addQuestion-textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(74, 144, 226, 0.25);
+  background: #1e2532;
+  color: #e2e8f0;
+  font-size: 1rem;
+  resize: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.addQuestion-textarea:focus {
+  outline: none;
+  border: 1px solid #4a90e2;
+  box-shadow: 0 0 12px rgba(74, 144, 226, 0.5);
+}
+
+/* Keyword input */
+.keyword-input-wrapper {
+  display: flex;
+  gap: 8px;
+}
+
+.addQuestion-input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(74, 144, 226, 0.25);
+  background: #1e2532;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.addQuestion-input:focus {
+  outline: none;
+  border: 1px solid #4a90e2;
+  box-shadow: 0 0 12px rgba(74, 144, 226, 0.5);
+}
+
+/* Add keyword button */
+.keyword-btn {
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.keyword-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #5a9eff, #3c6bb3);
+}
+
+/* Keywords list */
+.keywords-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keyword-item {
+  background: rgba(74, 144, 226, 0.25);
+  color: #e2e8f0;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+/* Error message */
+.addQuestion-error {
+  color: #f56565;
+  font-weight: 500;
+}
+
+/* Submit button */
+.addQuestion-submit {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.addQuestion-submit:hover {
+  background: linear-gradient(135deg, #5a9eff, #3c6bb3);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(74, 144, 226, 0.5);
+}
+
+/* Success box */
+.addQuestion-success {
+  margin-top: 15px;
+  padding: 12px;
+  background: rgba(74, 144, 226, 0.1);
+  border-radius: 12px;
+  color: #a0f0ff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Go back button */
+.go-back-btn {
+  background: transparent;
+  border: 1px solid #4a90e2;
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: #4a90e2;
+  font-weight: 500;
+  cursor: pointer;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.go-back-btn:hover {
+  background: #4a90e2;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .addQuestion-container {
+    padding: 18px;
+    margin: 15px;
+    max-width: 100%; /* prevent overflow */
+  }
+}
